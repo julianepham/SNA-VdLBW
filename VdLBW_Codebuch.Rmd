@@ -42,7 +42,7 @@ library(knitr)
 | `LV_Jahr` | Jahr der Verleihung des Landesverdienstkreuzes | 2016 bis 2026 |
 | `Geschlecht` | Geschlecht der Person | m, w, d |
 | `Titel` | Höchster akademischer oder politischer Titel | Text als Abkürzung (z. B. Dr.), keiner |
-| `Wohnort` | Wohnort laut Trägerliste 2026 | Text |
+| `Wohnort` | Wohnort laut Trägerliste | Text |
 | `Landkreis_BW` | Landkreis des Wohnorts in BW | Text |
 | `Region_BW` | Geografische Einordnung des Landkreises innerhalb BW | Nord, Süd, Mitte, Ost, West, außerhalb BW |
 | `Berufsfeld_1` | Primäres gesellschaftliches Wirkungsfeld | siehe Abschnitt 2.3 |
@@ -74,9 +74,9 @@ Für Personen sind `Org_Typ`, `Org_Ebene` und `Org_Sektor` mit `NA` belegt (anal
 
 | Variable | Beschreibung | Ausprägungen |
 |:--|:--|:--|
-| `Source` | ID des Ausgangsknotens | Text |
-| `Target` | ID des Zielknotens | Text |
-| `Rolle` | Funktion der Person in der Organisation oder Art der Personenbeziehung | Gründer/in, Leitung/Geschäftsführung, Vorstand/Präsidium, Mitglied, Beschäftigt/tätig, Botschafter/in, Aufsichtsrat, Dozent/in, Kuratorium, Trainer, personell, institutionell |
+| `from` | ID des Ausgangsknotens | Text |
+| `to` | ID des Zielknotens | Text |
+| `Rolle` | Funktion der Person in der Organisation oder Art der Personenbeziehung | aufsichtsrat, Beiratsmitglied, beschaeftigt_taetig, botschafterin,  dozentin, gruenderin, institutionell, Kandidat, kuratorium, leitung_ceo,  Mitbeguender, Mitbegruender,  mitglied, personell, Sekretear, Trainer, vorstand_praesidium, Vorsitzender |
 | `Beziehungstyp` | Strukturelle Art der Kante | Person-Organisation, Person-Person |
 | `Gewicht` | Stärke und Belegbarkeit der Verbindung | 1, 2, 3, 4 (siehe Gewichtungsschema) |
 
