@@ -62,7 +62,7 @@ Bildung, Gesundheit, Infrastruktur, Kultur, Landwirtschaft, Medien, Musik, Natur
 
 | Variable | Beschreibung | Ausprägungen |
 |:--|:--|:--|
-| `Org_Typ` | Organisationsform | Behörde, Beirat/Kommission, Bildungseinrichtung, Diakonie, Film, Forschungseinrichtung, Genossenschaft, Gesundheitseinrichtung, Handelskammer, Hilfsorganisation, Hochschule, Initiative, Kultureinrichtung, Medien, Messe, Museum, NGO, Partei, Politik, Stiftung, Unternehmen, Verband, Verein |
+| `Org_Typ` | Organisationsform | Behörde, Beirat/Kommission, Bildungseinrichtung, Diakonie, Film, Forschungseinrichtung, Genossenschaft, Gesundheitseinrichtung, Handelskammer, Hilfsorganisation, Hochschule, Initiative, Kultureinrichtung, Medien, Messe, Museum, NGO, Partei, Politik, Stiftung, Unternehmen, Verband, Verein, NA |
 | `Org_Ebene` | Geografische Reichweite der Organisation | lokal, regional, national, international |
 | `Org_Sektor` | Thematisches Wirkungsfeld der Organisation | Bildung, Gesundheit, Infrastruktur, Kultur, Landwirtschaft, Medien, Natur/Umwelt, Politik, Religion, Sport, Wirtschaft, Wissenschaft, Zivilgesellschaft |
 
