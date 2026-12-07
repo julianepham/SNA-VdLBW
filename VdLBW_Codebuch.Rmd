@@ -53,7 +53,7 @@ library(knitr)
 
 ## 2.3 Ausprägungen Berufsfeld (`Berufsfeld_1`, `Berufsfeld_2`)
 
-Bildung, Gesundheit, Infrastruktur, Kultur, Kultur/Literatur, Kultur/Museum, Kultur/Musik, Kultur/Tanz, Kultur/Theater, Landwirtschaft, Medien, Natur/Umwelt, Politik, Recht, Sozialpädagok, Sport, Wirtschaft, Wissenschaft, Zivilgesellschaft/NGO, keine, NA
+Bildung, Gesundheit, Infrastruktur, Kultur, Landwirtschaft, Medien, Musik, Natur, Politik, Recht, Sozialpädagok, Sport, Wirtschaft, Wissenschaft, Zivilgesellschaft/NGO, keine, NA
 
 `keine` = kein Feld belegt (v. a. bei `Berufsfeld_2`); `NA` = nicht anwendbar (Organisationen).
 
